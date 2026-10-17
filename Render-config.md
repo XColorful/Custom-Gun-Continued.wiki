@@ -41,7 +41,7 @@
 	KeepDisplayGunHUD = false
 	ForceDisplayGunHUD = true
 	EnableShooterOperationHUD = true
-	GunDescriptionWidth = 200
+	GunDescriptionWidth = 180
 	AppendResourceLocationInTooltip = true
 	EnableLaserFadeOut = true
 	BulletHoleParticleLife = 400
@@ -92,7 +92,7 @@ Path: `render`
 	KeepDisplayGunHUD = false
 	ForceDisplayGunHUD = true
 	EnableShooterOperationHUD = true
-	GunDescriptionWidth = 200
+	GunDescriptionWidth = 180
 	AppendResourceLocationInTooltip = true
 	EnableLaserFadeOut = true
 	BulletHoleParticleLife = 400
